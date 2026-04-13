@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.mcp.json
+AGENTS.md
+debug.png
+example.png
+screenshot_*.png
+JobDescription*.txt
+requirements_*.txt
+!requirements.txt
